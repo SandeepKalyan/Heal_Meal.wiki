@@ -292,7 +292,7 @@ API Response
 ### `GET /api/products`
 
 Response Body
-'''
+```
 [
     {
         "id": 1,
@@ -348,7 +348,7 @@ Response Body
         "url": "main6.png"
     }
 ]
-'''
+```
 
 Returns a list of food items in the DB
 
