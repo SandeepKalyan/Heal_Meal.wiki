@@ -4,18 +4,19 @@ The Heal Meal website provides APIs for creating users and ordering scrumptious 
 ## APIs
 
 The APIs are listed below:
-
-* `POST /api/register`
-* `POST /api/login`
-* `GET /api/user`
-* `POST /api/logout`
-* `POST /api/addtocart`
-* `POST /api/clearcart`
-* `GET /api/cart`
-* `GET /api/orders`
-* `GET /api/products`
-* `POST /api/buycart`
-* `POST /api/clearorders`
+|API                        | Description
+|----------------------------|-----------------------------------------------------------------------------|
+|* `POST /api/register`      |Pushes User registry data to database for further authentication.
+|* `POST /api/login`         |Verifies the authenticity of the information provided and creates a JWT token when info is authentic
+|* `GET /api/user`          |Fetches the data of the user when user is logged else returns unauth meggase
+|* `POST /api/logout`        |Expires the JWT token and logs out the user.
+|* `POST /api/addtocart`|Take in the name of the food product runs a query for it in the products table and adds the product to the user cart
+|* `POST /api/clearcart`|Clears the user cart by removing all the items in the cart
+|* `GET /api/cart`| Fetches the list of food products contained in the cart
+|* `GET /api/orders`| Fetches the list of orders done by the registered user
+|* `GET /api/products`| Fetches the list of food products on the menu/DB.
+|* `POST /api/buycart`| Checks out the list of products from the cart and migrates them to previous orders.
+|* `POST /api/clearorders`| Clears out the history of previous orders of a registered user.
 
 ## SignUp and Login APIs
 
